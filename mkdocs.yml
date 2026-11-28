@@ -41,7 +41,7 @@ nav:
           - "Meta SeamlessStreaming": "phase-1-modellrecherche/Meta SeamlessStreaming.md"
           - "Microsoft Azure Live Interpreter": "phase-1-modellrecherche/Microsoft Azure Speech Translation - Live Interpreter.md"
           - "NVIDIA Riva": "phase-1-modellrecherche/NVIDIA Riva - Speech NIM Pipeline.md"
-      - Architekturdiagramme: phase-1-modellrecherche/architekturdiagramme
+      - Architekturdiagramme: phase-1-modellrecherche/Architekturdiagramme.md
   - 'Phase 2 – Kriterien & Testdesign':
       - Überblick: phase-2-testdesign/index.md
       - Bewertungsmetriken: phase-2-testdesign/metriken.md
