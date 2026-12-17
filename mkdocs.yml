@@ -46,8 +46,11 @@ nav:
       - Überblick: phase-2-testdesign/index.md
       - Bewertungsmetriken: phase-2-testdesign/metriken.md
       - Testplan & Szenarien: phase-2-testdesign/testplan.md
-      - Testkorpus: phase-2-testdesign/testkorpus.md
-  - 'Phase 3 – Evaluierung': phase-3-evaluierung/index.md
+      - Testkorpus: 
+          - Unsere Audioaufnahmen: phase-2-testdesign/Checkliste Audios für Testkorpus.md
+  - 'Phase 3 – Evaluierung': 
+      - Kandidaten Implementierung: 
+          - Google Cloud: phase-3-evaluierung/Google Cloud Dokumentation.md
   - 'Phase 4 – Auswertung & Übergabe': phase-4-auswertung/index.md
   - Projektfortschritt:
       - Überblick: projektfortschritt/index.md

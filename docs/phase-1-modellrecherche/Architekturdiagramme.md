@@ -8,8 +8,7 @@ Datum: 02.11.2026, 08.11.2026
 
 # Fertige Architektur
 
-
-<https://student-team-j5t5civk.atlassian.net/wiki/spaces/TD/whiteboard/50135041>
+![Alt text](Benchmark.png)
 
 
 ## Speech-to-Speech-Lösung
